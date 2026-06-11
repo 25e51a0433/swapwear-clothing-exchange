@@ -1,0 +1,559 @@
+.brand-logo{
+  text-decoration:none !important;
+}
+
+.brand-name{
+  font-size:2.6rem;
+  font-weight:900;
+  letter-spacing:-2px;
+
+  background:linear-gradient(
+    135deg,
+    #00c896 0%,
+    #00e5a8 25%,
+    #22c55e 50%,
+    #6c63ff 75%,
+    #8b5cf6 100%
+  );
+
+  background-size:300% 300%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:gradientMove 6s ease infinite;
+
+  text-shadow:
+    0 0 15px rgba(0,200,150,.25),
+    0 0 30px rgba(108,99,255,.15);
+}
+
+@keyframes gradientMove{
+  0%{ background-position:0% 50%; }
+  50%{ background-position:100% 50%; }
+  100%{ background-position:0% 50%; }
+}
+
+/* ===== FINAL COLORFUL FEATURE PANELS ===== */
+
+.home-page .row.g-4.mt-5{
+  margin-top:70px !important;
+}
+
+.home-page .feature-card.pop-card{
+  min-height:280px;
+  padding:40px;
+  border-radius:30px;
+  border:none;
+  overflow:hidden;
+  box-shadow:
+    0 12px 30px rgba(0,0,0,.09),
+    0 3px 10px rgba(0,0,0,.04);
+  transition:all .35s ease;
+}
+
+.home-page .feature-card.pop-card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:
+    0 22px 45px rgba(0,0,0,.14),
+    0 8px 20px rgba(0,0,0,.06);
+}
+
+/* Panel background colors */
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(1) .feature-card{
+  background:#E7F7EA;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(2) .feature-card{
+  background:#E8F4FF;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(3) .feature-card{
+  background:#FFF6D8;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(4) .feature-card{
+  background:#F0E4FF;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(5) .feature-card{
+  background:#FFF0DE;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(6) .feature-card{
+  background:#FDE7EB;
+}
+
+/* Icon circle */
+
+.home-page .feature-icon{
+  width:95px;
+  height:95px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:28px;
+  font-size:2.9rem;
+  transition:all .35s ease;
+}
+
+.home-page .feature-card:hover .feature-icon{
+  transform:translateY(-8px) scale(1.08);
+}
+
+/* Icon circle colors */
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(1) .feature-icon{
+  background:#CDEFD4;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(2) .feature-icon{
+  background:#D4E8FF;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(3) .feature-icon{
+  background:#FFF0B5;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(4) .feature-icon{
+  background:#E1CCFF;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(5) .feature-icon{
+  background:#FFDAB8;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(6) .feature-icon{
+  background:#F8D1D8;
+}
+
+/* Heading colors */
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(1) h4{
+  color:#0B6B2F;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(2) h4{
+  color:#0D5CC9;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(3) h4{
+  color:#806400;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(4) h4{
+  color:#4B1599;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(5) h4{
+  color:#A94B00;
+}
+
+.home-page .row.g-4.mt-5 > .col-md-4:nth-child(6) h4{
+  color:#8D1630;
+}
+
+.home-page .feature-card h4{
+  font-size:2rem;
+  font-weight:800;
+  margin:0 0 18px;
+}
+
+.home-page .feature-card h4::after{
+  content:"";
+  display:block;
+  width:42px;
+  height:3px;
+  margin-top:14px;
+  border-radius:20px;
+  background:currentColor;
+}
+
+.home-page .feature-card p{
+  color:#667085;
+  font-size:1.08rem;
+  line-height:1.65;
+  margin:0;
+}
+
+@media(max-width:900px){
+  .home-page .row.g-4.mt-5{
+    margin-top:40px !important;
+  }
+
+  .home-page .feature-card.pop-card{
+    min-height:auto;
+  }
+}
+/* Listings Page - Soft Cream Theme */
+
+.listings-page {
+  min-height: 100vh;
+  background: #FAF7F2;
+  border-radius: 30px;
+  padding: 30px;
+}
+
+.listings-page .card {
+  border: none;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+/* Calculator Page */
+
+.calculator-page {
+  min-height: 100vh;
+  background: #FAF7F2; /* Soft Cream */
+  border-radius: 30px;
+  padding: 30px;
+}
+
+/* Calculator Panel */
+
+.calculator-page .card {
+  background: #FFFDF8;
+  border: none;
+  border-radius: 28px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* Inputs */
+
+.calculator-page .form-control,
+.calculator-page .form-select {
+  background: #F8F3EC;
+  border: 1px solid #E7DED1;
+  border-radius: 14px;
+}
+
+/* Result Box */
+
+.calculator-page .alert,
+.calculator-page .result-box {
+  background: #F5EFE4;
+  border: none;
+  color: #5C5148;
+  border-radius: 18px;
+}
+/* Calculator Page Theme */
+
+.calculator-page {
+  min-height: 100vh !important;
+  background: #FAF7F2 !important;
+  border-radius: 30px !important;
+  padding: 35px !important;
+}
+
+.calculator-page .card {
+  background: #FFFDF8 !important;
+  border: none !important;
+  border-radius: 28px !important;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.10) !important;
+}
+
+.calculator-page input,
+.calculator-page select,
+.calculator-page textarea,
+.calculator-page .form-control,
+.calculator-page .form-select {
+  background: #F8F3EC !important;
+  border: 1px solid #E4D8C8 !important;
+  border-radius: 14px !important;
+}
+
+.calculator-page .alert,
+.calculator-page .result-box {
+  background: #F1E7D8 !important;
+  color: #5C5148 !important;
+  border: none !important;
+  border-radius: 18px !important;
+}
+.additem-page{
+  min-height:100vh;
+  background:#FAF7F2;
+  border-radius:30px;
+  padding:30px;
+}
+
+.additem-page .card{
+  background:#FFFDF8;
+  border:none;
+  border-radius:24px;
+}
+.dashboard-page{
+  min-height:100vh;
+  background:#FAF7F2;
+  border-radius:30px;
+  padding:30px;
+}
+
+.dashboard-page .card{
+  background:#FFFDF8;
+  border:none;
+  border-radius:24px;
+}
+.swaps-page{
+  min-height:100vh;
+  background:#FAF7F2;
+  border-radius:30px;
+  padding:30px;
+}
+
+.swaps-page .card{
+  background:#FFFDF8;
+  border:none;
+  border-radius:24px;
+}
+/* Soft Lavender Header */
+
+.navbar {
+  background: #faf2fa !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.navbar-brand,
+.navbar .nav-link {
+  color: #4A4263 !important;
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+  color: #6B5CA5 !important;
+}
+html,
+body,
+#root {
+  background: #F3F8FF !important;
+  min-height: 100%;
+}
+
+.home-page {
+  background: #F3F8FF !important;
+  min-height: 100vh;
+  border-radius: 30px;
+  padding: 30px;
+}
+/* Global Background Fix */
+
+html,
+body,
+#root {
+  background: #F3F8FF !important;
+}
+
+.container {
+  background: transparent !important;
+}
+/* Pink Lavender Cards for Inner Pages */
+
+.listings-page .card,
+.calculator-page .card,
+.additem-page .card,
+.dashboard-page .card,
+.swaps-page .card {
+  background: #defaee !important;
+}
+/* Admin Page */
+
+.admin-page {
+  background: #F3F8FF !important;
+  min-height: 100vh;
+  border-radius: 30px;
+  padding: 30px;
+}
+
+.admin-page .card {
+  background: #F0C5F0 !important;
+  border: none !important;
+  border-radius: 24px !important;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.admin-tabs button {
+  border: none;
+  padding: 12px 24px;
+  border-radius: 16px;
+  background: #EEE8FA;
+  color: #4A4263;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.admin-tabs button:hover,
+.admin-tabs button.active {
+  background: #6B5CA5;
+  color: white;
+}
+
+.admin-card table {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.admin-card th {
+  color: #4A4263;
+}
+
+.admin-stat h4 {
+  font-weight: 800;
+  color: #4A4263;
+}
+/* ===== CLICKABLE HOME CARDS FIX ===== */
+
+.home-page .feature-card,
+.home-page .mini-stat,
+.home-page .floating-card {
+  text-decoration: none !important;
+  cursor: pointer;
+  display: block;
+  transition: all 0.35s ease;
+}
+
+.home-page .feature-card:hover,
+.home-page .mini-stat:hover,
+.home-page .floating-card:hover {
+  text-decoration: none !important;
+}
+
+.home-page .feature-card h4,
+.home-page .feature-card p,
+.home-page .mini-stat h3,
+.home-page .mini-stat p,
+.home-page .floating-card strong,
+.home-page .floating-card span {
+  text-decoration: none !important;
+}
+
+/* Keep card text colors clean after converting div to Link */
+
+.home-page .feature-card {
+  color: inherit !important;
+}
+
+.home-page .mini-stat {
+  color: inherit !important;
+}
+
+.home-page .floating-card {
+  color: inherit !important;
+}
+
+/* Remove blue/purple link color */
+
+.home-page a.feature-card:link,
+.home-page a.feature-card:visited,
+.home-page a.mini-stat:link,
+.home-page a.mini-stat:visited,
+.home-page a.floating-card:link,
+.home-page a.floating-card:visited {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+/* Better clickable feel */
+
+.home-page a.feature-card:active,
+.home-page a.mini-stat:active,
+.home-page a.floating-card:active {
+  transform: scale(0.98);
+}
+/* ===== PROFESSIONAL ADMIN PANEL ===== */
+
+.admin-hero {
+  background: linear-gradient(135deg, #6b5ca5, #8b5cf6, #00c896);
+  color: white;
+  padding: 35px;
+  border-radius: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.14);
+}
+
+.admin-badge {
+  background: rgba(255,255,255,0.22);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.admin-refresh {
+  border-radius: 16px;
+  font-weight: 700;
+  padding: 12px 22px;
+}
+
+.admin-stat {
+  border: none !important;
+  border-radius: 24px !important;
+  background: #defaee !important;
+  transition: all 0.3s ease;
+}
+
+.admin-stat:hover {
+  transform: translateY(-6px);
+}
+
+.admin-stat h4 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #4a4263;
+}
+
+.admin-card {
+  border: none !important;
+  border-radius: 28px !important;
+  background: #ffffff !important;
+  box-shadow: 0 14px 35px rgba(0,0,0,0.08);
+}
+
+.admin-card .card-body {
+  padding: 30px;
+}
+
+.admin-card table {
+  margin-bottom: 0;
+}
+
+.admin-card thead th {
+  background: #f3f0ff;
+  color: #4a4263;
+  font-weight: 800;
+  padding: 16px;
+}
+
+.admin-card tbody td {
+  padding: 16px;
+}
+
+.admin-tabs button {
+  border: none;
+  padding: 13px 28px;
+  border-radius: 18px;
+  background: #eee8fa;
+  color: #4a4263;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.admin-tabs button:hover,
+.admin-tabs button.active {
+  background: #6b5ca5;
+  color: white;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .admin-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
